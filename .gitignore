@@ -1,0 +1,13 @@
+# Third-party game material (sprites, backgrounds, map pieces, icons and the data derived from them).
+# It is NOT part of this repository: `npm run setup` downloads/generates it on your machine.
+/sprites/
+/decor/
+/backgrounds/
+/icons/
+/data/
+
+# Build output and local files
+/dist/
+/store/
+node_modules/
+.DS_Store

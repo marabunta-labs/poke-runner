@@ -1,0 +1,13 @@
+{
+  "name": "poke-runner",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Chrome's offline dinosaur game, but with Pokémon. A Chrome extension that opens by itself when you lose your connection.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "setup": "node scripts/build-assets.mjs && node scripts/build-decor.mjs && node scripts/build-icons.mjs"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/marabunta-labs/poke-runner.git" },
+  "homepage": "https://github.com/marabunta-labs/poke-runner"
+}

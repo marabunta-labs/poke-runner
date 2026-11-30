@@ -1,0 +1,286 @@
+{
+  "extName": {
+    "message": "Poké Runner"
+  },
+  "extDescription": {
+    "message": "O jogo do dinossauro do Chrome, mas com Pokémon. Abre sozinho quando você fica sem internet."
+  },
+  "actionTitle": {
+    "message": "Jogar Poké Runner"
+  },
+  "stageLabel": {
+    "message": "Jogo. Espaço ou seta para cima para pular, seta para baixo para rolar."
+  },
+  "msgStart": {
+    "message": "Pressione ESPAÇO para começar"
+  },
+  "msgOver": {
+    "message": "GAME OVER · ESPAÇO para tentar de novo"
+  },
+  "help": {
+    "message": "Espaço / ↑ pular · ↓ virar bola · Os voadores baixos se pulam, os do meio se desviam rolando"
+  },
+  "offlineText": {
+    "message": "Sem conexão: não foi possível abrir $HOST$. Jogue até a internet voltar.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "retry": {
+    "message": "Tentar de novo"
+  },
+  "barRunner": {
+    "message": "Você"
+  },
+  "barGround": {
+    "message": "Chão"
+  },
+  "barFly": {
+    "message": "Voadores"
+  },
+  "barBg": {
+    "message": "Fundo"
+  },
+  "settingsTitle": {
+    "message": "Configurações"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "tabRunner": {
+    "message": "Você (quem corre)"
+  },
+  "tabGround": {
+    "message": "Obstáculos no chão"
+  },
+  "tabFly": {
+    "message": "Voadores"
+  },
+  "tabBg": {
+    "message": "Fundo"
+  },
+  "search": {
+    "message": "Buscar por nome ou número"
+  },
+  "onlyFlying": {
+    "message": "Apenas tipo Voador"
+  },
+  "random": {
+    "message": "Aleatório"
+  },
+  "randomRunner": {
+    "message": "Um Pokémon diferente a cada partida."
+  },
+  "randomGround": {
+    "message": "Os obstáculos no chão serão qualquer Pokémon."
+  },
+  "randomFly": {
+    "message": "Os voadores serão qualquer Pokémon do tipo Voador."
+  },
+  "summaryRunner": {
+    "message": "Você corre com: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMulti": {
+    "message": "Escolhidos (clique para remover):"
+  },
+  "summaryNoFly": {
+    "message": "Nenhum: não aparecerão voadores. Escolha da lista."
+  },
+  "summaryBg": {
+    "message": "Fundo: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeChip": {
+    "message": "Remover $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noResults": {
+    "message": "Sem resultados"
+  },
+  "editName": {
+    "message": "Renomear $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameLabel": {
+    "message": "Apelido"
+  },
+  "renameHint": {
+    "message": "Deixe vazio para voltar ao nome original ($NAME$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "bgNone": {
+    "message": "Clássico"
+  },
+  "bgRoute": {
+    "message": "Rota"
+  },
+  "bgMeadow": {
+    "message": "Campo"
+  },
+  "bgForest": {
+    "message": "Floresta"
+  },
+  "bgBeach": {
+    "message": "Praia"
+  },
+  "bgBeachshore": {
+    "message": "Margem"
+  },
+  "bgDesert": {
+    "message": "Deserto"
+  },
+  "bgMountain": {
+    "message": "Montanha"
+  },
+  "bgCity": {
+    "message": "Cidade"
+  },
+  "bgRiver": {
+    "message": "Rio"
+  },
+  "bgEarthycave": {
+    "message": "Caverna"
+  },
+  "bgDampcave": {
+    "message": "Caverna úmida"
+  },
+  "bgVolcanocave": {
+    "message": "Vulcão"
+  },
+  "bgIcecave": {
+    "message": "Caverna de gelo"
+  },
+  "bgDeepsea": {
+    "message": "Fundo do mar"
+  },
+  "bgThunderplains": {
+    "message": "Planície elétrica"
+  },
+  "bgSpace": {
+    "message": "Espaço"
+  },
+  "all": {
+    "message": "Todos"
+  },
+  "none": {
+    "message": "Nenhum"
+  },
+  "ambient": {
+    "message": "Dia, noite e chuva"
+  },
+  "modeAria": {
+    "message": "Modo de jogo"
+  },
+  "modeFree": {
+    "message": "Livre"
+  },
+  "modeStory": {
+    "message": "História"
+  },
+  "levelsBtn": {
+    "message": "Níveis"
+  },
+  "levelsTitle": {
+    "message": "Níveis da história"
+  },
+  "levelsHint": {
+    "message": "Alcance a pontuação e derrote o chefe para liberar o próximo nível."
+  },
+  "levelName": {
+    "message": "Nível $N$ · $NAME$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "name": {
+        "content": "$2"
+      }
+    }
+  },
+  "levelGoal": {
+    "message": "Meta: $POINTS$ pontos",
+    "placeholders": {
+      "points": {
+        "content": "$1"
+      }
+    }
+  },
+  "levelBoss": {
+    "message": "Chefe: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "levelLocked": {
+    "message": "Bloqueado"
+  },
+  "msgStoryStart": {
+    "message": "Nível $N$ · $NAME$\nMeta: $POINTS$ pontos\nPressione ESPAÇO para começar",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "name": {
+        "content": "$2"
+      },
+      "points": {
+        "content": "$3"
+      }
+    }
+  },
+  "bossAppears": {
+    "message": "$NAME$ aparece!",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgLevelClear": {
+    "message": "Nível concluído! $STARS$\nPressione ESPAÇO para o próximo",
+    "placeholders": {
+      "stars": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgStoryDone": {
+    "message": "História concluída! $STARS$\nPressione ESPAÇO para jogar de novo",
+    "placeholders": {
+      "stars": {
+        "content": "$1"
+      }
+    }
+  }
+}

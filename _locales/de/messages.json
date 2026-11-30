@@ -1,0 +1,286 @@
+{
+  "extName": {
+    "message": "Poké Runner"
+  },
+  "extDescription": {
+    "message": "Das Dino-Spiel von Chrome, aber mit Pokémon. Startet automatisch, wenn die Internetverbindung ausfällt."
+  },
+  "actionTitle": {
+    "message": "Poké Runner spielen"
+  },
+  "stageLabel": {
+    "message": "Spiel. Leertaste oder Pfeil nach oben zum Springen, Pfeil nach unten zum Rollen."
+  },
+  "msgStart": {
+    "message": "Drücke LEERTASTE zum Starten"
+  },
+  "msgOver": {
+    "message": "GAME OVER · LEERTASTE für neuen Versuch"
+  },
+  "help": {
+    "message": "Leertaste / ↑ springen · ↓ zur Kugel rollen · Tiefe Flieger überspringt man, mittlere unterrollt man"
+  },
+  "offlineText": {
+    "message": "Keine Verbindung: $HOST$ konnte nicht geöffnet werden. Spiel, bis das Internet wieder da ist.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "retry": {
+    "message": "Erneut versuchen"
+  },
+  "barRunner": {
+    "message": "Du"
+  },
+  "barGround": {
+    "message": "Boden"
+  },
+  "barFly": {
+    "message": "Flieger"
+  },
+  "barBg": {
+    "message": "Hintergrund"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "tabRunner": {
+    "message": "Du (der Läufer)"
+  },
+  "tabGround": {
+    "message": "Hindernisse am Boden"
+  },
+  "tabFly": {
+    "message": "Flieger"
+  },
+  "tabBg": {
+    "message": "Hintergrund"
+  },
+  "search": {
+    "message": "Nach Name oder Nummer suchen"
+  },
+  "onlyFlying": {
+    "message": "Nur Flug-Typ"
+  },
+  "random": {
+    "message": "Zufall"
+  },
+  "randomRunner": {
+    "message": "Bei jedem Spiel ein anderes Pokémon."
+  },
+  "randomGround": {
+    "message": "Die Bodenhindernisse sind beliebige Pokémon."
+  },
+  "randomFly": {
+    "message": "Die Flieger sind beliebige Pokémon vom Typ Flug."
+  },
+  "summaryRunner": {
+    "message": "Du läufst mit: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMulti": {
+    "message": "Ausgewählt (zum Entfernen anklicken):"
+  },
+  "summaryNoFly": {
+    "message": "Keine: es erscheinen keine Flieger. Wähle welche aus der Liste."
+  },
+  "summaryBg": {
+    "message": "Hintergrund: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeChip": {
+    "message": "$NAME$ entfernen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noResults": {
+    "message": "Keine Ergebnisse"
+  },
+  "editName": {
+    "message": "$NAME$ umbenennen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameLabel": {
+    "message": "Spitzname"
+  },
+  "renameHint": {
+    "message": "Leer lassen, um zum Originalnamen ($NAME$) zurückzukehren.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "bgNone": {
+    "message": "Klassisch"
+  },
+  "bgRoute": {
+    "message": "Route"
+  },
+  "bgMeadow": {
+    "message": "Wiese"
+  },
+  "bgForest": {
+    "message": "Wald"
+  },
+  "bgBeach": {
+    "message": "Strand"
+  },
+  "bgBeachshore": {
+    "message": "Ufer"
+  },
+  "bgDesert": {
+    "message": "Wüste"
+  },
+  "bgMountain": {
+    "message": "Berg"
+  },
+  "bgCity": {
+    "message": "Stadt"
+  },
+  "bgRiver": {
+    "message": "Fluss"
+  },
+  "bgEarthycave": {
+    "message": "Höhle"
+  },
+  "bgDampcave": {
+    "message": "Feuchte Höhle"
+  },
+  "bgVolcanocave": {
+    "message": "Vulkan"
+  },
+  "bgIcecave": {
+    "message": "Eishöhle"
+  },
+  "bgDeepsea": {
+    "message": "Tiefsee"
+  },
+  "bgThunderplains": {
+    "message": "Donnerebene"
+  },
+  "bgSpace": {
+    "message": "Weltraum"
+  },
+  "all": {
+    "message": "Alle"
+  },
+  "none": {
+    "message": "Keine"
+  },
+  "ambient": {
+    "message": "Tag, Nacht und Regen"
+  },
+  "modeAria": {
+    "message": "Spielmodus"
+  },
+  "modeFree": {
+    "message": "Frei"
+  },
+  "modeStory": {
+    "message": "Story"
+  },
+  "levelsBtn": {
+    "message": "Level"
+  },
+  "levelsTitle": {
+    "message": "Story-Level"
+  },
+  "levelsHint": {
+    "message": "Erreiche die Punktzahl und besiege den Boss, um das nächste Level freizuschalten."
+  },
+  "levelName": {
+    "message": "Level $N$ · $NAME$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "name": {
+        "content": "$2"
+      }
+    }
+  },
+  "levelGoal": {
+    "message": "Ziel: $POINTS$ Punkte",
+    "placeholders": {
+      "points": {
+        "content": "$1"
+      }
+    }
+  },
+  "levelBoss": {
+    "message": "Boss: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "levelLocked": {
+    "message": "Gesperrt"
+  },
+  "msgStoryStart": {
+    "message": "Level $N$ · $NAME$\nZiel: $POINTS$ Punkte\nDrücke LEERTASTE zum Starten",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "name": {
+        "content": "$2"
+      },
+      "points": {
+        "content": "$3"
+      }
+    }
+  },
+  "bossAppears": {
+    "message": "$NAME$ erscheint!",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgLevelClear": {
+    "message": "Level geschafft! $STARS$\nDrücke LEERTASTE für das nächste",
+    "placeholders": {
+      "stars": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgStoryDone": {
+    "message": "Story abgeschlossen! $STARS$\nDrücke LEERTASTE zum Wiederspielen",
+    "placeholders": {
+      "stars": {
+        "content": "$1"
+      }
+    }
+  }
+}

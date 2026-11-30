@@ -1,0 +1,286 @@
+{
+  "extName": {
+    "message": "Poké Runner"
+  },
+  "extDescription": {
+    "message": "Chrome's offline dinosaur game, but with Pokémon. Opens by itself when you lose your connection."
+  },
+  "actionTitle": {
+    "message": "Play Poké Runner"
+  },
+  "stageLabel": {
+    "message": "Game. Space or up arrow to jump, down arrow to roll."
+  },
+  "msgStart": {
+    "message": "Press SPACE to start"
+  },
+  "msgOver": {
+    "message": "GAME OVER · SPACE to retry"
+  },
+  "help": {
+    "message": "Space / ↑ jump · ↓ roll into a ball · Low flyers are jumped, mid-height ones are dodged by rolling"
+  },
+  "offlineText": {
+    "message": "No connection: couldn't open $HOST$. Play while the internet comes back.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "barRunner": {
+    "message": "You"
+  },
+  "barGround": {
+    "message": "Ground"
+  },
+  "barFly": {
+    "message": "Flyers"
+  },
+  "barBg": {
+    "message": "Background"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "tabRunner": {
+    "message": "You (the runner)"
+  },
+  "tabGround": {
+    "message": "Ground obstacles"
+  },
+  "tabFly": {
+    "message": "Flyers"
+  },
+  "tabBg": {
+    "message": "Background"
+  },
+  "search": {
+    "message": "Search by name or number"
+  },
+  "onlyFlying": {
+    "message": "Flying type only"
+  },
+  "random": {
+    "message": "Random"
+  },
+  "randomRunner": {
+    "message": "A different Pokémon every run."
+  },
+  "randomGround": {
+    "message": "Ground obstacles will be any Pokémon."
+  },
+  "randomFly": {
+    "message": "Flyers will be any Flying-type Pokémon."
+  },
+  "summaryRunner": {
+    "message": "Running as: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "summaryMulti": {
+    "message": "Chosen (click one to remove it):"
+  },
+  "summaryNoFly": {
+    "message": "None: no flyers will appear. Pick some from the list."
+  },
+  "summaryBg": {
+    "message": "Background: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeChip": {
+    "message": "Remove $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noResults": {
+    "message": "No results"
+  },
+  "editName": {
+    "message": "Rename $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameLabel": {
+    "message": "Nickname"
+  },
+  "renameHint": {
+    "message": "Leave it empty to go back to the original name ($NAME$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "save": {
+    "message": "Save"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "bgNone": {
+    "message": "Classic"
+  },
+  "bgRoute": {
+    "message": "Route"
+  },
+  "bgMeadow": {
+    "message": "Meadow"
+  },
+  "bgForest": {
+    "message": "Forest"
+  },
+  "bgBeach": {
+    "message": "Beach"
+  },
+  "bgBeachshore": {
+    "message": "Shore"
+  },
+  "bgDesert": {
+    "message": "Desert"
+  },
+  "bgMountain": {
+    "message": "Mountain"
+  },
+  "bgCity": {
+    "message": "City"
+  },
+  "bgRiver": {
+    "message": "River"
+  },
+  "bgEarthycave": {
+    "message": "Cave"
+  },
+  "bgDampcave": {
+    "message": "Damp cave"
+  },
+  "bgVolcanocave": {
+    "message": "Volcano"
+  },
+  "bgIcecave": {
+    "message": "Ice cave"
+  },
+  "bgDeepsea": {
+    "message": "Deep sea"
+  },
+  "bgThunderplains": {
+    "message": "Thunder plains"
+  },
+  "bgSpace": {
+    "message": "Space"
+  },
+  "all": {
+    "message": "All"
+  },
+  "none": {
+    "message": "None"
+  },
+  "ambient": {
+    "message": "Day, night and rain"
+  },
+  "modeAria": {
+    "message": "Game mode"
+  },
+  "modeFree": {
+    "message": "Free"
+  },
+  "modeStory": {
+    "message": "Story"
+  },
+  "levelsBtn": {
+    "message": "Levels"
+  },
+  "levelsTitle": {
+    "message": "Story levels"
+  },
+  "levelsHint": {
+    "message": "Reach the score and defeat the boss to unlock the next level."
+  },
+  "levelName": {
+    "message": "Level $N$ · $NAME$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "name": {
+        "content": "$2"
+      }
+    }
+  },
+  "levelGoal": {
+    "message": "Goal: $POINTS$ points",
+    "placeholders": {
+      "points": {
+        "content": "$1"
+      }
+    }
+  },
+  "levelBoss": {
+    "message": "Boss: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "levelLocked": {
+    "message": "Locked"
+  },
+  "msgStoryStart": {
+    "message": "Level $N$ · $NAME$\nGoal: $POINTS$ points\nPress SPACE to start",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "name": {
+        "content": "$2"
+      },
+      "points": {
+        "content": "$3"
+      }
+    }
+  },
+  "bossAppears": {
+    "message": "$NAME$ appears!",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgLevelClear": {
+    "message": "Level cleared! $STARS$\nPress SPACE for the next level",
+    "placeholders": {
+      "stars": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgStoryDone": {
+    "message": "Story complete! $STARS$\nPress SPACE to play again",
+    "placeholders": {
+      "stars": {
+        "content": "$1"
+      }
+    }
+  }
+}

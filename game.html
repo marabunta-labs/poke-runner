@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poké Runner</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <main>
+    <div id="offline" class="offline" role="status" hidden>
+      <span id="offline-text"></span>
+      <button id="retry" type="button" data-i18n="retry"></button>
+    </div>
+
+    <div class="topbar">
+      <h1 data-i18n="extName">Poké Runner</h1>
+      <div class="modes" role="group" data-i18n-attr="aria-label:modeAria">
+        <button type="button" data-mode="free" aria-pressed="true" data-i18n="modeFree"></button>
+        <button type="button" data-mode="story" aria-pressed="false" data-i18n="modeStory"></button>
+      </div>
+    </div>
+
+    <div id="stage" class="stage" role="img" data-i18n-attr="aria-label:stageLabel">
+      <div id="bg" class="bg" aria-hidden="true"></div>
+      <div id="decor" class="decor-layer" aria-hidden="true"></div>
+      <div id="ground" class="ground"></div>
+      <div id="night" class="night" aria-hidden="true"></div>
+      <canvas id="fx" class="fx" aria-hidden="true"></canvas>
+      <div id="who" class="who"></div>
+      <div id="goal" class="goal" hidden></div>
+      <div id="boss" class="boss" hidden>
+        <span id="boss-name"></span>
+        <div class="hpbar"><i id="boss-hp"></i></div>
+      </div>
+      <div class="hud" aria-live="off"><span class="hi-part">HI <span id="hi">00000</span></span> <span id="score">00000</span></div>
+      <div id="msg" class="msg"></div>
+    </div>
+    <p class="help" data-i18n="help"></p>
+
+    <nav class="bar" id="bar">
+      <button type="button" class="barbtn story-only" id="levels-btn"><span class="barlabel" data-i18n="levelsBtn"></span><span class="barvalue" id="bar-level"></span></button>
+      <button type="button" class="barbtn" data-tab="runner"><span class="barlabel" data-i18n="barRunner"></span><span class="barvalue" id="bar-runner"></span></button>
+      <button type="button" class="barbtn" data-tab="ground"><span class="barlabel" data-i18n="barGround"></span><span class="barvalue" id="bar-ground"></span></button>
+      <button type="button" class="barbtn" data-tab="fly"><span class="barlabel" data-i18n="barFly"></span><span class="barvalue" id="bar-fly"></span></button>
+      <button type="button" class="barbtn" data-tab="bg"><span class="barlabel" data-i18n="barBg"></span><span class="barvalue" id="bar-bg"></span></button>
+    </nav>
+  </main>
+
+  <dialog id="settings" aria-labelledby="settings-title">
+    <header class="dlg-head">
+      <h2 id="settings-title" data-i18n="settingsTitle"></h2>
+      <button id="close" type="button" class="icon-btn" data-i18n-attr="aria-label:close,title:close">✕</button>
+    </header>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="toolbar" class="toolbar">
+      <input id="search" type="search" data-i18n-attr="placeholder:search,aria-label:search" autocomplete="off">
+      <label id="only-flying-label" hidden><input id="only-flying" type="checkbox" checked> <span data-i18n="onlyFlying"></span></label>
+    </div>
+    <div id="random-row" class="random-row">
+      <button id="random" type="button" class="randombtn" aria-pressed="false">🎲 <span data-i18n="random"></span></button>
+      <span id="list-buttons" class="list-buttons">
+        <button id="select-all" type="button"></button>
+        <button id="select-none" type="button" data-i18n="none"></button>
+      </span>
+      <span id="random-hint" class="hint"></span>
+    </div>
+    <label id="ambient-label" class="ambient-label" hidden><input id="ambient" type="checkbox"> <span data-i18n="ambient"></span></label>
+    <p id="summary" class="summary"></p>
+    <div id="chips" class="chips"></div>
+    <div id="grid" class="grid" role="tabpanel"></div>
+  </dialog>
+
+  <dialog id="levels" aria-labelledby="levels-title">
+    <header class="dlg-head">
+      <h2 id="levels-title" data-i18n="levelsTitle"></h2>
+      <button id="levels-close" type="button" class="icon-btn" data-i18n-attr="aria-label:close,title:close">✕</button>
+    </header>
+    <p class="hint" data-i18n="levelsHint"></p>
+    <div id="levels-grid" class="levels-grid"></div>
+  </dialog>
+
+  <dialog id="rename" aria-labelledby="rename-title">
+    <form id="rename-form" method="dialog">
+      <h2 id="rename-title"></h2>
+      <label for="rename-input" data-i18n="renameLabel"></label>
+      <input id="rename-input" maxlength="20" autocomplete="off">
+      <p id="rename-hint" class="hint"></p>
+      <div class="actions">
+        <button type="button" id="rename-cancel" data-i18n="cancel"></button>
+        <button type="submit" id="rename-save" data-i18n="save"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="decor.js"></script>
+  <script src="story.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
