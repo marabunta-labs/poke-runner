@@ -6,7 +6,8 @@
   "license": "MIT",
   "engines": { "node": ">=18" },
   "scripts": {
-    "setup": "node scripts/build-assets.mjs && node scripts/build-decor.mjs && node scripts/build-icons.mjs"
+    "setup": "node scripts/build-assets.mjs && node scripts/build-decor.mjs && node scripts/build-icons.mjs",
+    "zip": "mkdir -p dist /tmp/poke-runner && cp -R manifest.json background.js game.html game.css game.js story.js decor.js _locales data decor backgrounds icons sprites /tmp/poke-runner/ && (cd /tmp && zip -r \"$OLDPWD/dist/poke-runner-v$npm_package_version.zip\" poke-runner -x \"*.DS_Store\") && rm -rf /tmp/poke-runner"
   },
   "repository": { "type": "git", "url": "git+https://github.com/marabunta-labs/poke-runner.git" },
   "homepage": "https://github.com/marabunta-labs/poke-runner"
