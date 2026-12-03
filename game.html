@@ -45,6 +45,10 @@
       <button type="button" class="barbtn" data-tab="fly"><span class="barlabel" data-i18n="barFly"></span><span class="barvalue" id="bar-fly"></span></button>
       <button type="button" class="barbtn" data-tab="bg"><span class="barlabel" data-i18n="barBg"></span><span class="barvalue" id="bar-bg"></span></button>
     </nav>
+    <p id="web-banner" hidden style="text-align:center; margin-top:16px; font-size:14px;">
+      ⚡ <a href="https://github.com/marabunta-labs/poke-runner/releases/download/v1.3.0/poke-runner-v1.3.0.zip">Download Chrome Extension (ZIP)</a> ·
+      <a href="https://github.com/marabunta-labs/poke-runner#install-step-by-step" target="_blank" rel="noopener">How to install</a>
+    </p>
   </main>
 
   <dialog id="settings" aria-labelledby="settings-title">
@@ -96,5 +100,15 @@
   <script src="decor.js"></script>
   <script src="story.js"></script>
   <script src="game.js"></script>
+  <script>
+    if (location.protocol.startsWith('http')) {
+      const es = (new URLSearchParams(location.search).get('lang') || navigator.language || '').toLowerCase().startsWith('es');
+      const b = document.getElementById('web-banner');
+      if (es) {
+        b.innerHTML = '⚡ <a href="https://github.com/marabunta-labs/poke-runner/releases/download/v1.3.0/poke-runner-v1.3.0.zip">Descargar extensión para Chrome (ZIP)</a> · <a href="https://github.com/marabunta-labs/poke-runner#-en-espa%C3%B1ol" target="_blank" rel="noopener">Cómo instalarla</a>';
+      }
+      b.hidden = false;
+    }
+  </script>
 </body>
 </html>

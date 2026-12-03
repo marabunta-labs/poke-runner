@@ -2,10 +2,14 @@
 
 **Chrome's "no internet" dinosaur game, but with Pokémon.** A Chrome extension that opens a Pokémon runner by itself when you lose your connection, and that you can also play any time you like.
 
-> By [Marabunta Labs](https://github.com/marabunta-labs). Private repository, for personal use.
+> By [Marabunta Labs](https://github.com/marabunta-labs). For personal use.
 > Unofficial fan project. Not affiliated with, endorsed by or sponsored by Nintendo, Game Freak or The Pokémon Company. See [Credits and legal](#credits-and-legal).
 >
 > 🇪🇸 [Guía de instalación en español](#-en-español)
+
+
+> 🎮 **[Play it online right now](https://marabunta-labs.github.io/poke-runner/)** — Try the full game in your browser without installing anything.
+> ⬇️ **[Download Poké Runner v1.3.0 (ZIP)](https://github.com/marabunta-labs/poke-runner/releases/download/v1.3.0/poke-runner-v1.3.0.zip)** — Ready to load in Chrome, Edge, Brave, Opera or Vivaldi.
 
 ## Features
 
@@ -25,14 +29,14 @@ Everything the game needs (sprites, animations, backgrounds, scenery, icons and 
 
 ### 1. Get the folder
 
-- On GitHub, click **Code → Download ZIP** and unzip it, or clone it: `git clone https://github.com/marabunta-labs/poke-runner.git`
-- Leave the folder somewhere permanent (for example `Documents/poke-runner`). Chrome runs the extension from that folder: if you delete it the extension stops working, and if you move it you will have to load it again (and your settings and story progress start from zero).
+- Download **[poke-runner-v1.3.0.zip](https://github.com/marabunta-labs/poke-runner/releases/download/v1.3.0/poke-runner-v1.3.0.zip)** from the [latest release](https://github.com/marabunta-labs/poke-runner/releases/latest) and unzip it *(or clone the repository if you want the build scripts: `git clone https://github.com/marabunta-labs/poke-runner.git`)*.
+- Leave the `poke-runner` folder somewhere permanent (for example `Documents/poke-runner`). Chrome runs the extension from that folder: if you delete it the extension stops working, and if you move it you will have to load it again (and your settings and story progress start from zero).
 
 ### 2. Turn on Developer mode and load the extension
 
 1. Type `chrome://extensions` in the address bar (in Edge it is `edge://extensions`, in Brave `brave://extensions`...).
 2. Turn on **Developer mode**, top right ①.
-3. Click **Load unpacked** ② and choose the `poke-runner` folder (the one that contains `manifest.json`).
+3. Click **Load unpacked** ② and choose the `poke-runner` folder (the one that contains `manifest.json`) — or simply **drag and drop** the unzipped `poke-runner` folder anywhere onto the extensions page.
 
 ![chrome://extensions with Developer mode turned on and the Load unpacked button](docs/screenshots/en/1-developer-mode.png)
 
@@ -95,7 +99,7 @@ Settings and story progress are saved in the browser (`localStorage`), only on y
 
 ## Credits and legal
 
-Poké Runner is a non-commercial fan project made for fun. **Pokémon and all related names, characters and graphics are © Nintendo, Creatures Inc. and GAME FREAK inc.** This repository is **private**: it includes a copy of that material, downloaded with `npm run setup` from the sources below, only so the extension can be installed directly for personal use. That material is not ours to share: keep this repository private and don't publish it (on a public repository, a website, the Chrome Web Store...).
+Poké Runner is a non-commercial fan project made for fun. **Pokémon and all related names, characters and graphics are © Nintendo, Creatures Inc. and GAME FREAK inc.** This repository includes a copy of that material, downloaded with `npm run setup` from the sources below, only so the extension can be installed directly for personal use. That material is not ours to share.
 
 | Material | Source |
 | :--- | :--- |
@@ -112,6 +116,9 @@ The source code of this repository is under the [MIT license](LICENSE) (that lic
 
 ## 🇪🇸 En español
 
+> 🎮 **[Pruébalo online ahora mismo](https://marabunta-labs.github.io/poke-runner/)** — Juega directamente en tu navegador sin instalar nada.
+> ⬇️ **[Descargar Poké Runner v1.3.0 (ZIP)](https://github.com/marabunta-labs/poke-runner/releases/download/v1.3.0/poke-runner-v1.3.0.zip)** — Listo para cargar en Chrome, Edge, Brave, Opera o Vivaldi.
+
 **El juego del dinosaurio de Chrome (el de cuando no hay internet), pero con Pokémon.** Es una extensión que, cuando te quedas sin conexión, convierte la pestaña en el juego, y que puedes abrir cuando quieras con su icono.
 
 - Eliges quién corre, cuáles te salen como obstáculos y cuáles vuelan; saltas y te haces bola para esquivar.
@@ -125,14 +132,14 @@ Todo lo que necesita el juego (sprites, animaciones, fondos, decorado, iconos y 
 
 #### 1. Consigue la carpeta
 
-- En GitHub, pulsa **Code → Download ZIP** y descomprímelo, o clónalo: `git clone https://github.com/marabunta-labs/poke-runner.git`
-- Deja la carpeta en un sitio fijo (por ejemplo `Documentos/poke-runner`). Chrome ejecuta la extensión desde esa carpeta: si la borras deja de funcionar, y si la mueves tendrás que volver a cargarla (y tus ajustes y tu progreso del modo Historia empiezan de cero).
+- Descarga **[poke-runner-v1.3.0.zip](https://github.com/marabunta-labs/poke-runner/releases/download/v1.3.0/poke-runner-v1.3.0.zip)** desde la [última versión publicada](https://github.com/marabunta-labs/poke-runner/releases/latest) y descomprímelo *(o clona el repositorio si quieres los scripts de construcción: `git clone https://github.com/marabunta-labs/poke-runner.git`)*.
+- Deja la carpeta `poke-runner` en un sitio fijo (por ejemplo `Documentos/poke-runner`). Chrome ejecuta la extensión desde esa carpeta: si la borras deja de funcionar, y si la mueves tendrás que volver a cargarla (y tus ajustes y tu progreso del modo Historia empiezan de cero).
 
 #### 2. Activa el modo desarrollador y carga la extensión
 
 1. Escribe `chrome://extensions` en la barra de direcciones (en Edge es `edge://extensions`, en Brave `brave://extensions`...).
 2. Activa **Modo Desarrollador**, arriba a la derecha ①.
-3. Pulsa **Cargar descomprimida** ② y elige la carpeta `poke-runner` (la que contiene `manifest.json`).
+3. Pulsa **Cargar descomprimida** ② y elige la carpeta `poke-runner` (la que contiene `manifest.json`) — o simplemente **arrastra y suelta** la carpeta `poke-runner` descomprimida directamente encima de la página.
 
 ![chrome://extensions con el Modo Desarrollador activado y el botón Cargar descomprimida](docs/screenshots/es/1-developer-mode.png)
 
@@ -182,4 +189,4 @@ Todo se guarda solo en el navegador y se usa la próxima vez que el juego se abr
 
 ### Material de terceros
 
-Pokémon y todos sus nombres, personajes y gráficos son © Nintendo, Creatures Inc. y GAME FREAK inc. Este repositorio es **privado**: incluye una copia de ese material, descargada con `npm run setup` desde las fuentes de los [créditos](#credits-and-legal), solo para poder instalar la extensión directamente, para uso personal. Ese material no es nuestro para compartirlo: mantén el repositorio privado y no lo publiques (en un repositorio público, una web, la Chrome Web Store...).
+Pokémon y todos sus nombres, personajes y gráficos son © Nintendo, Creatures Inc. y GAME FREAK inc. Este repositorio incluye una copia de ese material, descargada con `npm run setup` desde las fuentes de los [créditos](#credits-and-legal), solo para poder instalar la extensión directamente, para uso personal. Ese material no es nuestro para compartirlo.
