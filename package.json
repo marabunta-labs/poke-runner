@@ -1,6 +1,6 @@
 {
   "name": "poke-runner",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "private": true,
   "description": "Chrome's offline dinosaur game, but with Pokémon. A Chrome extension that opens by itself when you lose your connection.",
   "license": "MIT",
