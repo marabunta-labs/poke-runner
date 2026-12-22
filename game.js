@@ -127,7 +127,7 @@ let anims = {};
 let ALL_IDS = [];
 let FLY_IDS = [];
 // Voladores cuyo sprite de vuelo los muestra posados (no hay otro en Black/White ni en Mystery Dungeon): no salen como voladores.
-const PERCHED = new Set([16, 18, 198, 276, 277, 519, 520, 580, 581, 627]);
+const PERCHED = new Set([18, 277, 520, 581]);
 const byId = new Map();
 let settings = structuredClone(DEFAULTS);
 

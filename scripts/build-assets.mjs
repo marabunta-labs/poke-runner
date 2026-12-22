@@ -89,6 +89,7 @@ const FLY_ANIMS = ['Hover']; // si no hay, se usa la de andar
 // FlapAround es una animación "dando vueltas" (el bicho gira en todas las direcciones), no sirve
 // para ver un vuelo de lado: esos Pokémon usan su GIF de Black/White al volar (fly = null).
 // Su "Walk" es solo un montón de tierra (van bajo tierra): usamos Idle, donde se les ve asomar.
+const FLAP_SIDE = new Set([16, 198, 276, 519, 580, 627]);
 const WALK_OVERRIDE = { 50: 'Idle', 51: 'Idle' };
 
 function parseAnims(xml) {
@@ -132,6 +133,9 @@ async function buildAnimations(list) {
         await download(`${PMD}/${dir}/${a.f}-Anim.png`, join(ROOT, `sprites/pmd/${id}-${a.f}.png`));
       }
       anims[id] = { walk, fly };
+      // Estos 6 solo tienen FlapAround (giran sobre sí mismos). sprites/pmd/<id>-FlapSide.png (versionado en el repo) usa solo
+      // sus fotogramas 0, 1, 16 y 17, que miran de lado con las alas abiertas y cerradas, en las filas de derecha e izquierda.
+      if (FLAP_SIDE.has(id)) anims[id].fly = { f: 'FlapSide', w: own('FlapAround').w, h: own('FlapAround').h, d: [3, 3, 3, 3] };
     } catch {
       missing.push(id); // sin sprites PMD: el juego usará el GIF de Black/White
     }
