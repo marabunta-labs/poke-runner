@@ -16,10 +16,6 @@ const CSV = 'https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/cs
 const SPRITES =
   'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white';
 
-// El GIF de Black/White de estos voladores los muestra posados; usamos las animaciones de Pokémon Showdown,
-// donde van volando con las alas abiertas (miran a la izquierda, como los GIF de B/W).
-const FLYING_GIFS = { 12: 'butterfree', 17: 'pidgeotto', 18: 'pidgeot', 267: 'beautifly', 277: 'swellow', 520: 'tranquill', 581: 'swanna' };
-
 const exists = (p) => access(p).then(() => true, () => false);
 
 async function get(url, tries = 4) {
@@ -174,10 +170,6 @@ async function main() {
     if (++done % 100 === 0) console.log(`  ${done}/${list.length}`);
   });
   console.log(`Listo. Archivos nuevos descargados: ${fresh}`);
-
-  for (const [id, name] of Object.entries(FLYING_GIFS)) {
-    await writeFile(join(ROOT, `sprites/ani/${id}.gif`), await get(`https://play.pokemonshowdown.com/sprites/ani/${name}.gif`));
-  }
 
   await buildBackgrounds();
   const anims = await buildAnimations(list);

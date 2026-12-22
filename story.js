@@ -65,8 +65,8 @@ const Story = (() => {
       const base = pokemon.filter((p) => !LEGENDARY.has(p.id) && p.types.some((tp) => LEVELS[n - 1].types.includes(tp)));
       let ground = base.filter((p) => !p.flying).map((p) => p.id);
       if (ground.length < 6) ground = base.map((p) => p.id);
-      let fly = base.filter((p) => p.flying).map((p) => p.id);
-      if (fly.length < 3) fly = pokemon.filter((p) => p.flying && !LEGENDARY.has(p.id)).map((p) => p.id);
+      let fly = base.filter((p) => p.flying && !PERCHED.has(p.id)).map((p) => p.id);
+      if (fly.length < 3) fly = pokemon.filter((p) => p.flying && !PERCHED.has(p.id) && !LEGENDARY.has(p.id)).map((p) => p.id);
       pools.set(n, { ground, fly });
     }
     return pools.get(n);

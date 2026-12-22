@@ -24,7 +24,7 @@ const STORE_KEY = 'pokedino:v1';
 const DEFAULTS = {
   runner: 25, runnerRandom: false,
   ground: [74, 331, 43, 100], groundRandom: false,
-  fly: [41, 142, 16], flyRandom: false,
+  fly: [41, 142, 22], flyRandom: false,
   bg: 'route', hi: 0, nicks: {}, ambient: true,
   mode: 'free', story: { unlocked: 1, level: 1, stars: {} },
 };
@@ -126,6 +126,8 @@ let pokemon = [];
 let anims = {};
 let ALL_IDS = [];
 let FLY_IDS = [];
+// Voladores cuyo sprite de vuelo los muestra posados (no hay otro en Black/White ni en Mystery Dungeon): no salen como voladores.
+const PERCHED = new Set([16, 18, 198, 276, 277, 519, 520, 580, 581, 627]);
 const byId = new Map();
 let settings = structuredClone(DEFAULTS);
 
@@ -1092,7 +1094,7 @@ async function init() {
   anims = animData;
   pokemon.forEach((p) => byId.set(p.id, p));
   ALL_IDS = pokemon.map((p) => p.id);
-  FLY_IDS = pokemon.filter((p) => p.flying).map((p) => p.id);
+  FLY_IDS = pokemon.filter((p) => p.flying && !PERCHED.has(p.id)).map((p) => p.id);
 
   loadSettings();
   hiEl.textContent = fmt(settings.hi);
