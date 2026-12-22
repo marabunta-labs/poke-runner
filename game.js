@@ -127,7 +127,7 @@ let anims = {};
 let ALL_IDS = [];
 let FLY_IDS = [];
 // Voladores cuyo sprite de vuelo los muestra posados (no hay otro en Black/White ni en Mystery Dungeon): no salen como voladores.
-const PERCHED = new Set([18, 277, 520, 581]);
+const PERCHED = new Set([520]);
 const byId = new Map();
 let settings = structuredClone(DEFAULTS);
 
@@ -322,26 +322,16 @@ const dialogOpen = () => $('settings').open || $('rename').open || $('levels').o
 async function setRunner(id) {
   const token = ++runnerToken;
   const flier = Boolean(byId.get(id).flying);
-  const [spec, airSpec] = await Promise.all([ensureSprite(id, 'walk'), flier ? ensureSprite(id, 'fly') : null]);
+  // Los voladores usan siempre su sprite de vuelo (aunque estén en el suelo), para que no cambie de dibujo al saltar.
+  const spec = await ensureSprite(id, flier ? 'fly' : 'walk');
   if (token !== runnerToken || !spec) return;
   runner.el?.remove();
-  runner.air?.el.remove();
   runner = makeSprite(spec, 'right', { height: realHeightPx(id), ...SIZE.runner });
   runner.anim?.pause(); // se anima solo al correr
   runner.rate = spec.pmd ? rateFor(spec, 9, 0.5, 1.5) : 1;
   runner.el.classList.add('runner');
   stageEl.appendChild(runner.el);
-  // Los voladores siguen batiendo las alas al saltar: con su animación de vuelo si es distinta a la
-  // de andar (runner.air), o con la misma de andar si ya es un vuelo (runner.flier).
-  runner.flier = flier;
-  runner.air = null;
-  if (flier && airSpec && airSpec.src !== spec.src) {
-    runner.air = makeSprite(airSpec, 'right', { height: runner.h, min: runner.h, max: runner.h });
-    runner.air.rate = airSpec.pmd ? rateFor(airSpec, 9, 0.5, 1.5) : 1;
-    runner.air.el.classList.add('runner');
-    runner.air.el.style.display = 'none';
-    stageEl.appendChild(runner.air.el);
-  }
+  runner.flier = flier; // los voladores siguen batiendo las alas también en el suelo
   currentRunnerId = id;
   updateWho();
 }
@@ -686,21 +676,14 @@ function syncRunnerAnim() {
   const a = runner.anim;
   if (a) {
     const grounded = y === 0 && !ducking;
-    const flapping = runner.flier && !runner.air && y > 0; // vuela con su propia animación de andar
-    run(a, (runner.rate * speed) / SPEED_START, active && (grounded || flapping));
+    run(a, (runner.rate * speed) / SPEED_START, active && (grounded || runner.flier));
     if (ducking && y === 0) a.currentTime = 0; // en la bola, siempre el primer fotograma (postura neutra)
   }
-  if (runner.air?.anim) run(runner.air.anim, (runner.air.rate * speed) / SPEED_START, active && y > 0);
 }
 
 function render(f = 1) {
   if (runner.el) {
-    // En el aire, los voladores con animación de vuelo propia cambian a ella.
-    const useAir = Boolean(runner.air) && y > 0;
-    runner.el.style.display = useAir ? 'none' : '';
-    if (runner.air) runner.air.el.style.display = useAir ? '' : 'none';
-    const shown = useAir ? runner.air : runner;
-    shown.el.style.transform = runnerTransform(shown, RUNNER_X, y, ducking && y === 0, dist);
+    runner.el.style.transform = runnerTransform(runner, RUNNER_X, y, ducking && y === 0, dist);
   }
   for (const o of obstacles) o.el.style.transform = `translate(${o.x}px, ${-o.y}px)${o.flip ? ' scale(-1, 1)' : ''}`;
   for (const d of decor) d.el.style.transform = `translateX(${d.x}px)`;

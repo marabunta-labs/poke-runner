@@ -89,7 +89,7 @@ const FLY_ANIMS = ['Hover']; // si no hay, se usa la de andar
 // FlapAround es una animación "dando vueltas" (el bicho gira en todas las direcciones), no sirve
 // para ver un vuelo de lado: esos Pokémon usan su GIF de Black/White al volar (fly = null).
 // Su "Walk" es solo un montón de tierra (van bajo tierra): usamos Idle, donde se les ve asomar.
-const FLAP_SIDE = new Set([16, 198, 276, 519, 580, 627]);
+const FLAP_SIDE = new Set([16, 18, 198, 276, 277, 519, 580, 581, 627]);
 const WALK_OVERRIDE = { 50: 'Idle', 51: 'Idle' };
 
 function parseAnims(xml) {
